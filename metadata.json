@@ -1,0 +1,6 @@
+{
+  "name": "BARUDAK TRIP",
+  "description": "Platform open trip pendakian gunung dan petualangan alam premium dengan sistem booking otomatis, payment gateway Midtrans, e-ticket QR Code, customer dashboard, serta advanced admin dashboard & CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
